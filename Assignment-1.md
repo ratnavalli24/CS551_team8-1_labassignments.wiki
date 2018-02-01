@@ -20,5 +20,4 @@
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/graph5.PNG)
 
 4)Create Wiki pageCreate a wiki page for your lab assignment through GitHub. Put the screenshots of analytics graph under documentation directory in the localand   sync it to remote GitHub
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/2018-01-31%20(5).lnk
-)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/2018-01-31%20(5).lnk)

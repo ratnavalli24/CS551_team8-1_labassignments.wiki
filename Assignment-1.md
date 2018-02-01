@@ -1,10 +1,10 @@
                                                ## LAB ASSIGNMENT 1 ## 
 
 1) Create Hello World App in android and briefly summarize the steps in the wiki page
-Install the android studio 
-Create a new project and name it as hello world 
-Write hello world on the blue print of android sdk selected
-Run it on emulator to get the hello world app 
+Install the android studio.
+Create a new project and name it as hello world. 
+Write hello world on the blue print of android sdk selected.
+Run it on emulator to get the hello world app. 
 Screenshots are attached below.
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/helloworld1.PNG)
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/helloworld2.PNG?raw=true)

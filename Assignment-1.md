@@ -22,4 +22,6 @@
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/graph5.PNG)
 
 4)Create Wiki pageCreate a wiki page for your lab assignment through GitHub. Put the screenshots of analytics graph under documentation directory in the localand   sync it to remote GitHub
+
+5)Creatly ToolDraw the class diagram for bank ATM
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/creately.png)

@@ -6,6 +6,8 @@
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/helloworld3.PNG?raw=true)
 
 2)Create GitHub Account.Create a repository by name "CS5551_teamname_labassignments"Create 2 (Source and Documentation) directories in local GitHuband push it to remote
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/githubdesk.PNG)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/github%20site.PNG)
 
 3)Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/zen1.PNG)
@@ -20,4 +22,4 @@
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/graph5.PNG)
 
 4)Create Wiki pageCreate a wiki page for your lab assignment through GitHub. Put the screenshots of analytics graph under documentation directory in the localand   sync it to remote GitHub
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/2018-01-31%20(5).lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%201/Documentation/creately.png)

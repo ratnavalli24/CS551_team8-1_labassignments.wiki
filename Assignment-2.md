@@ -1,1 +1,11 @@
-## LAB ASSIGNMENT 2 ##
+                                               ## LAB ASSIGNMENT 2 ##
+
+**TEAM MEMBERS**
+
+RATNAVALLI, AVASARALA (CLASS ID : "2")
+
+SINDHUJA, THOUTULA (CLASS ID : "43")
+
+
+
+**WEB APPLICATION USING BOOTSRAP FRAMEWORK**

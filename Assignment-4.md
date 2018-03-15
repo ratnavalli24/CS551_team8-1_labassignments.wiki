@@ -94,7 +94,7 @@ The browser views of the above images are as shown:
 
 ![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%204/Documentation/tslint.PNG)
 
-![]()
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%204/Documentation/Code%201.PNG)
 
 **Cardova :** 
 

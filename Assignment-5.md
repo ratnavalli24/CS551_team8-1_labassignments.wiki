@@ -100,7 +100,7 @@ Use at least one useful node module related to your project.
 
 We made use of the Google geo location plugin related to our project to make sure we show the users current location which is most needed in any of the travel and tourism application. 
 
-![](https://github.com/ratnavalli24/CS551_team81_labassignments/blob/master/Assignment%205/Documentation/current%20location.PNG)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/current%20location.PNG?raw=true)
 
 **5.User Interface:** 
 

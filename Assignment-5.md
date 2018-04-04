@@ -10,17 +10,17 @@ Here, we have created both Login and Register Pages in ionic framework where ema
 
 **Login Page:**
 
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/login%20-%20Shortcut.lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/login.JPG)
 
 **Register Page:**
 
 The register page we created has got the fields of name, email, username, password and password confirmation setup as shown below with the title being **Rover.**
 
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/register%20-%20Shortcut.lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/register.JPG)
 
 **Registration confirmed:**
 
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/register2%20-%20Shortcut.lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/register2.JPG)
 
 **2.Database**
 
@@ -33,11 +33,11 @@ The following are the MongoDB documents and command prompt screenshots :
 
 **Command prompt MongoDB:**
 
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/db%20-%20Shortcut.lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/db.JPG)
 
 **Updated mongoDB:**
 
-![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/db2%20-%20Shortcut.lnk)
+![](https://github.com/ratnavalli24/CS551_team8-1_labassignments/blob/master/Assignment%205/Documentation/db2.JPG)
 
 **Mlab collection:**
 

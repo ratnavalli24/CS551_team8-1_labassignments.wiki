@@ -6,13 +6,13 @@
 
 **Class ID : "43"**
 
-**Contributions :** Completed the Login and Registration Activities along with the test cases and performed the plugin, documentation and performance part of it.
+**Contributions :** Completed the Home Page Activity with the  **Google Places API** and also dealt with the Performance Analysis and CRUD operations in mongoDB, documentation and performance part of it along with the mlab collections, database part.
 
 **TECHNICAL PARTNER : RATNAVALLI AVASARALA**
 
 **Class ID : "2"**
 
-Contributions : Completed the Home Page Activity with the Mashup of two APIs i.e., the geo location and the google places API and performed the deployment along with the performance, documentation and performance part of it.
+**Contributions :** Completed the Login and Registration Pages along with the Node modules related to our project i.e to know the current location and performed the plugin, documentation and performance part of it along with the mlab collections, database part.
 
 **Complete the following using MEAN stack:**
 

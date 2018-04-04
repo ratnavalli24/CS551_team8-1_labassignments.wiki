@@ -100,9 +100,9 @@ www.mongodb.com
 
 www.stackoverflow.com
 
-Source code 
+Source code from previous exercises. 
 
-**Source:**
+**Source Code:**
 
 https://github.com/ratnavalli24/CS551_team8-1_labassignments/tree/master/Assignment%205/Source
 

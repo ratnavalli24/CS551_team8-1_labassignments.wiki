@@ -1,5 +1,19 @@
 ## Lab Assignment 5
 
+**TEAM ID : 8-1**
+
+**NAME : SINDHUJA THOUTULA**
+
+**Class ID : "43"**
+
+**Contributions :** Completed the Login and Registration Activities along with the test cases and performed the plugin, documentation and performance part of it.
+
+**TECHNICAL PARTNER : RATNAVALLI AVASARALA**
+
+**Class ID : "2"**
+
+Contributions : Completed the Home Page Activity with the Mashup of two APIs i.e., the geo location and the google places API and performed the deployment along with the performance, documentation and performance part of it.
+
 **Complete the following using MEAN stack:**
 
 **Create a client-server application having**

@@ -1,16 +1,16 @@
-##LAB ASSIGNMENT 6##
+# LAB ASSIGNMENT 6
 
 **Name : Ratnavalli Avasarala**
 
 **Class ID: 2**
 
-**Contributions : 50% (Pushing the Project into Git, Configuration files required for Cloud deployment)
+**Contributions : 50% (Pushing the Project into Git, Configuration files required for Cloud deployment)**
 
 **Partner's Name : Sindhuja Thoutula**
 
 **Class ID: 43**
 
-**Contributions : 50% (Heroku Cloud Deployment, Wiki document, Turntin document)
+**Contributions : 50% (Heroku Cloud Deployment, Wiki document, Turntin document)**
 
 **Deploy your project(part/whole) on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure, play store and share the link in the wiki page.**
 
